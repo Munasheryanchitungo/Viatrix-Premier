@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Viatrix Premier Solutions</title>
+
+   <!-- font awesome cdn link  -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery-js/1.4.0/css/lightgallery.min.css">
+
+   <link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css" />
+
+   <!-- custom css file link  -->
+   <link rel="stylesheet" href="css/style.css">
+
+   <style>
+      /* Added logo styles */
+      .header-logo {
+         height: 40px;
+         width: auto;
+         transition: all 0.3s ease;
+      }
+      
+      .header-logo:hover {
+         transform: scale(1.05);
+      }
+      
+      .left-logo {
+         margin-right: 20px;
+      }
+      
+      .right-logo {
+         margin-left: 20px;
+      }
+      
+      @media (max-width: 768px) {
+         .header-logo {
+            height: 30px;
+         }
+         .right-logo {
+            display: none;
+         }
+      }
+   </style>
+</head>
+
+<body>
+
+   <!-- header section starts  -->
+   <header class="header">
+      <!-- Left Logo -->
+      <div class="left-logo">
+         <a href="#">
+            <img src="images/logo.jpg" alt="Viatrix Premier Logo" class="header-logo">
+         </a>
+      </div>
+
+      <a href="#" class="logo">Viatrix<span>Premier</span></a>
+
+      <nav class="navbar">
+         <a href="#home">home</a>
+         <a href="ventures.html">Ventures</a>
+         <a href="#services">services</a>
+         <a href="#values">core values</a>
+         <a href="#contact">contact</a>
+         <a href="insights.html">Insights</a>
+      </nav>
+
+      <!-- Right Logo -->
+      <div class="right-logo">
+         <img src="images/logo-alt.png" alt="Viatrix Premier Secondary Logo" class="header-logo">
+      </div>
+
+      <div class="icons">
+         <div id="menu-btn" class="fas fa-bars"></div>
+         <div id="info-btn" class="fas fa-info-circle" title="Click to See Contact Info"></div>
+         <div id="search-btn" class="fas fa-search" title="Click to See Search Box"></div>
+         <div id="login-btn" class="fas fa-user" title="Click to See Login Form"></div>
+         <div id="theme-btn" class="fas fa-moon" title="Toggle Dark Mode"></div>
+      </div>
+
+      <form action="" class="search-form">
+         <input type="search" name="" placeholder="search here..." id="search-box">
+         <label for="search-box" class="fas fa-search"></label>
+      </form>
+
+      <form action="" class="login-form">
+         <h3>login form</h3>
+         <input type="email" placeholder="enter your email" class="box">
+         <input type="password" placeholder="enter your password" class="box">
+         <div class="flex">
+            <input type="checkbox" name="" id="remember-me">
+            <label for="remember-me">remember me</label>
+            <a href="#">forgot password?</a>
+         </div>
+         <input type="submit" value="login now" class="btn">
+         <p>don't have an account <a href="#">create one!</a></p>
+      </form>
+   </header>
+
+   <div class="contact-info">
+      <div id="close-contact-info" class="fas fa-times"></div>
+
+      <div class="info">
+         <i class="fas fa-phone"></i>
+         <h3>phone number</h3>
+         <p><a href="tel:+1234567890">+263777461209</a></p>
+         <p><a href="tel:+1112223333">+263784274886</a></p>
+      </div>
+
+      <div class="info">
+         <i class="fas fa-envelope"></i>
+         <h3>email address</h3>
+         <p><a href="mailto:info@viatrixpremier.com">viatrixps@gmail.com</a></p>
+         <p><a href="mailto:contact@viatrixpremier.com">info@viatrixpremier.com</a></p>
+      </div>
+
+      <div class="info">
+         <i class="fas fa-map-marker-alt"></i>
+         <h3>office address</h3>
+         <p><a href="https://maps.google.com/?q=New+York,+USA+-+10001" target="_blank">Zimbabwe, Harare</a></p>
+      </div>
+
+      <div class="info">
+         <i class="fas fa-clock"></i>
+         <h3>working hours</h3>
+         <p>Monday - Friday: 9:00 - 17:00</p>
+         <p>Saturday: 9:00 - 13:00</p>
+      </div>
+
+      <div class="share">
+         <a href="https://facebook.com/yourpage" class="fab fa-facebook-f" target="_blank" title="Facebook"></a>
+         <a href="https://twitter.com/yourhandle" class="fab fa-twitter" target="_blank" title="Twitter"></a>
+         <a href="https://instagram.com/yourprofile" class="fab fa-instagram" target="_blank" title="Instagram"></a>
+         <a href="https://linkedin.com/company/yourcompany" class="fab fa-linkedin" target="_blank" title="LinkedIn"></a>
+         <a href="https://wa.me/1234567890" class="fab fa-whatsapp" target="_blank" title="WhatsApp"></a>
+      </div>
+   </div>
+
+   <!-- home section starts  -->
+   <section class="home" id="home">
+      <div class="swiper home-slider">
+         <div class="swiper-wrapper">
+            <section class="swiper-slide slide" style="background: url(images/logo.jpg) no-repeat;">
+               <div class="content">
+                  <h3>Where dreams face reality</h3>                                                   
+                  <p>Your premier partner for innovative business solutions and strategic growth.</p>
+                  <a href="#about" class="btn">get started</a>
+               </div>
+            </section>
+
+            <section class="swiper-slide slide" style="background: url(images/home-slide-2.jpg) no-repeat;">
+               <div class="content">
+                  <h3>Transforming visions into success</h3>
+                  <p>We cultivate dynamic business networks that generate, innovate, and establish game-changing ideas, driving growth and success.</p>
+                  <a href="#about" class="btn">get started</a>
+               </div>
+            </section>
+
+            <section class="swiper-slide slide" style="background: url(images/home-slide-3.jpg) no-repeat;">
+               <div class="content">
+                  <h3>Empowering global entrepreneurs</h3>
+                  <p>Our mission is to become a leading business network empowering innovators worldwide with cutting-edge solutions.</p>
+                  <a href="#about" class="btn">get started</a>
+               </div>
+            </section>
+         </div>
+
+         <div class="swiper-button-next"></div>
+         <div class="swiper-button-prev"></div>
+      </div>
+   </section>
+
+   <!-- about section starts  -->
+   <section class="about" id="about">
+      <h1 class="heading"> about us </h1>
+
+      <div class="row">
+         <div class="video">
+            <video src="images/about-vid.mp4" loop muted autoplay></video>
+         </div>
+
+         <div class="content">
+            <h3>Viatrix Premier Solutions</h3>
+            <p>We are a premier business solutions provider dedicated to cultivating dynamic networks that generate, innovate, and establish game-changing ideas. Our approach combines strategic thinking with practical execution to drive growth and success for our clients.</p>
+            <a href="#services" class="btn">read more</a>
+         </div>
+      </div>
+
+      <div class="box-container">
+         <div class="box">
+            <h3>3+</h3>
+            <p>years of experience</p>
+         </div>
+
+         <div class="box">
+            <h3>50+</h3>
+            <p>successful projects</p>
+         </div>
+
+         <div class="box">
+            <h3>90+</h3>
+            <p>satiesfied clients</p>
+         </div>
+
+         <div class="box">
+            <h3>50+</h3>
+            <p>expert professionals</p>
+         </div>
+      </div>
+   </section>
+
+   <!-- mission/vision section starts -->
+   <section class="services" id="mission">
+      <h1 class="heading"> our purpose </h1>
+
+      <div class="box-container">
+         <div class="box">
+            <img src="images/mission-icon.png" alt="">
+            <h3>Our Mission</h3>
+            <p>"To cultivate a dynamic business network that generates, innovates, and establishes game-changing ideas, driving growth and success."</p>
+         </div>
+
+         <div class="box">
+            <img src="images/vision-icon.png" alt="">
+            <h3>Our Vision</h3>
+            <p>To become a leading business network empowering entrepreneurs and innovators globally with cutting-edge solutions and strategic partnerships.</p>
+         </div>
+      </div>
+   </section>
+
+   <!-- values section starts  -->
+   <section class="services" id="values">
+      <h1 class="heading"> our core values </h1>
+
+      <div class="box-container">
+         <div class="box">
+            <img src="images/innovation-icon.png" alt="">
+            <h3>Pioneering Spirit</h3>
+            <p>Innovating and nurturing new business ideas from inception to maturity, constantly pushing boundaries to create transformative solutions.</p>
+         </div>
+
+         <div class="box">
+            <img src="images/network-icon.png" alt="">
+            <h3>Networking</h3>
+            <p>Cultivating meaningful relationships that uplift and unite us towards collective success, building bridges between ideas and opportunities.</p>
+         </div>
+
+         <div class="box">
+            <img src="images/transparency-icon.png" alt="">
+            <h3>Transparency</h3>
+            <p>Prioritizing open and effective communication, fostering trust and collaboration within our network through honesty and clarity.</p>
+         </div>
+
+         <div class="box">
+            <img src="images/resilience-icon.png" alt="">
+            <h3>Resilience</h3>
+            <p>Adapting to change with agility, making informed decisions and adjusting our systems to thrive in an ever-evolving business landscape.</p>
+         </div>
+         
+         <div class="box">
+            <img src="images/accuracy-icon.png" alt="">
+            <h3>Accuracy</h3>
+            <p>Striving for precision and reliability in all our endeavors, ensuring high-quality outcomes and building trust with our partners and stakeholders.</p>
+         </div>
+      </div>
+   </section>
+
+   <!-- services section starts  -->
+   <section class="services" id="services">
+      <h1 class="heading"> our services </h1>
+
+      <div class="box-container">
+         <div class="box">
+            <img src="images/strategy-icon.png" alt="">
+            <h3>Business Strategy</h3>
+            <p>Comprehensive strategic planning to position your business for sustainable growth and competitive advantage in your market.</p>
+         </div>
+
+         <div class="box">
+            <img src="images/innovation-icon.png" alt="">
+            <h3>Innovation Consulting</h3>
+            <p>Helping businesses develop and implement innovative solutions to stay ahead in rapidly changing markets.</p>
+         </div>
+
+         <div class="box">
+            <img src="images/network-icon.png" alt="">
+            <h3>Network Development</h3>
+            <p>Building and nurturing professional networks that create opportunities and foster collaborative success.</p>
+         </div>
+
+         <div class="box">
+            <img src="images/digital-icon.png" alt="">
+            <h3>Digital Transformation</h3>
+            <p>Guiding businesses through technological change to improve operations, customer experience, and market reach.</p>
+         </div>
+
+         <div class="box">
+            <img src="images/leadership-icon.png" alt="">
+            <h3>Leadership Development</h3>
+            <p>Developing executive talent and leadership capabilities to drive organizational success and cultural transformation.</p>
+         </div>
+      </div>
+   </section>
+
+   <!-- contact section starts  -->
+   <section class="contact" id="contact">
+      <h1 class="heading"> contact us </h1>
+
+      <div class="row">
+         <iframe class="map"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1910.1052263696788!2d31.04846131574482!3d-17.82575949999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1931a5d14e5f5b7d%3A0x5d7a1b9a9a9a9a9a!2sEastgate%20Centre%2C%20Harare!5e0!3m2!1sen!2szw!4v1718210623453!5m2!1sen!2szw"
+            allowfullscreen="" loading="lazy"></iframe>
+
+         <form action="">
+            <h3>get in touch</h3>
+            <input type="text" placeholder="name" class="box">
+            <input type="email" placeholder="email" class="box">
+            <input type="number" placeholder="phone" class="box">
+            <textarea name="" placeholder="message" class="box" id="" cols="30" rows="10"></textarea>
+            <input type="submit" value="send message" class="btn">
+         </form>
+      </div>
+   </section>
+
+   <!-- blogs section starts  -->
+   <section class="blogs" id="blogs">
+      <h1 class="heading"> our insights </h1>
+
+      <div class="swiper blogs-slider">
+         <div class="swiper-wrapper">
+            <div class="swiper-slide slide">
+               <div class="image">
+                  <img src="images/business-trends.jpg" alt="">
+               </div>
+               <div class="content">
+                  <h3>Emerging Business Trends</h3>
+                  <p>Analysis of current market trends and how they're shaping the future of business innovation and strategy.</p>
+               </div>
+            </div>
+
+            <div class="swiper-slide slide">
+               <div class="image">
+                  <img src="images/network-growth.jpg" alt="">
+               </div>
+               <div class="content">
+                  <h3>Network Growth Strategies</h3>
+                  <p>Effective approaches to building professional networks that drive business opportunities and collaborative success.</p>
+               </div>
+            </div>
+
+            <div class="swiper-slide slide">
+               <div class="image">
+                  <img src="images/innovation-insights.jpg" alt="">
+               </div>
+               <div class="content">
+                  <h3>Innovation Insights</h3>
+                  <p>Exploring how businesses can foster innovation culture and implement transformative ideas successfully.</p>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+
+   <!-- client logo section starts -->
+   <section class="logo-container">
+      <div class="swiper logo-slider">
+         <div class="swiper-wrapper">
+            <div class="swiper-slide slide"><img src="images/client-logo-1.png" alt=""></div>
+            <div class="swiper-slide slide"><img src="images/client-logo-2.png" alt=""></div>
+            <div class="swiper-slide slide"><img src="images/client-logo-3.png" alt=""></div>
+            <div class="swiper-slide slide"><img src="images/client-logo-4.png" alt=""></div>
+            <div class="swiper-slide slide"><img src="images/client-logo-5.png" alt=""></div>
+            <div class="swiper-slide slide"><img src="images/client-logo-6.png" alt=""></div>
+         </div>
+      </div>
+   </section>
+
+   <!-- footer section starts  -->
+   <section class="footer">
+      <div class="links">
+         <a class="btn" href="#home">home</a>
+         <a class="btn" href="#about">about</a>
+         <a class="btn" href="#services">services</a>
+         <a class="btn" href="#values">core values</a>
+         <a class="btn" href="#contact">contact</a>
+         <a class="btn" href="#blogs">insights</a>
+      </div>
+
+      <div class="credit"> created by <span>Munashe Chitungo</span> | all rights reserved </div>
+   </section>
+
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery-js/1.4.0/js/lightgallery.min.js"></script>
+   <script src="https://unpkg.com/swiper@7/swiper-bundle.min.js"></script>
+   <script src="js/script.js"></script>
+
+   <script>
+      lightGallery(document.querySelector('.projects .box-container'));
+   </script>
+</body>
+</html>
